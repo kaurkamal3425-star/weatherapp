@@ -1,0 +1,205 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: hsl(0, 0%, 95%);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.weatherForm {
+    margin: 20px;
+}
+
+.cityInput {
+    padding: 5px;
+    font-size: 1.75rem;
+    font-weight: bold;
+    border: 2px solid hsla(0, 0%, 20%, 0.3);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+}
+
+button[type="submit"] {
+    padding: 5px 10px;
+    font-size: 1.75rem;
+    font-weight: bold;
+    background-color: hsl(122, 39%, 50%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: hsl(122, 39%, 40%);
+}
+
+.card {
+    background: linear-gradient(180deg, hsl(210, 100%, 75%), hsl(40, 100%, 75%));
+    padding: 20px;
+    box-shadow: 2px 2px 5px hsla(0, 0%, 0%, 0.5);
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 2.75rem;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.25rem;
+    margin: 10px 0;
+}
+
+.cityDisplay, .tempDisplay {
+    font-weight: bold;
+    font-size: 2.75rem;
+    color: hsla(0, 0%, 0%, 0.75);
+    margin-bottom: 15px;
+}
+
+.humidityDisplay {
+    font-weight: bold;
+    margin-bottom: 15px ;
+}
+
+.descDisplay {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+
+.weatherEmoji {
+    margin: 0;
+    font-size: 5.5rem;
+}
+
+.errorDisplay {
+    font-size: 2rem;
+    font-weight: bold;
+    color: hsla(0, 0%, 0%, 0.75);
+ }
+
+
+/* VERY SMALL PHONES */
+@media (max-width: 299px) {
+
+    .cityInput {
+        width: 150px;
+        font-size: 0.9rem;
+        margin: 1.75px;
+    }
+
+    button[type="submit"] {
+        font-size: 0.9rem;
+        margin: 1.75px;
+    }
+
+    .card {
+        min-width: 0;
+        width: 65%;
+        padding: 5px;
+    }
+
+    h1 {
+        font-size: 1.2rem;
+    }
+     
+    .cityDisplay,
+    .tempDisplay {
+        font-size: 1.3rem;
+        margin-bottom: 0.3rem;
+    }
+
+     .humidityDisplay {
+        font-size: 0.75rem;
+        margin-bottom: 0.3rem ;
+    }
+ 
+    .descDisplay {
+        font-size: 1.1rem;
+    }
+
+    .weatherEmoji {
+        font-size: 2.2rem;
+    }
+
+    .errorDisplay {
+        font-size: 1.1rem;
+    }
+}
+
+/* SMALL AND NORMAL PHONES */
+@media (min-width: 300px) and (max-width: 480px) {
+
+    .cityInput {
+        width: 200px;
+        font-size: 1.2rem;
+        margin: 5px;
+    }
+
+    button[type="submit"] {
+        font-size: 1.2rem;
+        margin: 5px;
+    }
+
+    .card {
+        min-width: 0;
+        width: 70%;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .cityDisplay,
+    .tempDisplay {
+        font-size: 2.4rem;
+    }
+
+    .humidityDisplay {
+        font-size: 1.2rem;
+    }
+
+    .descDisplay {
+        font-size: 1.9rem;
+    }
+
+    .weatherEmoji {
+        font-size: 3.5rem;
+    }
+}
+
+/* LARGE PHONES AND TABLETS */
+@media (min-width: 481px) and (max-width: 900px) {
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    .cityDisplay,
+    .tempDisplay {
+        font-size: 3rem;
+    }
+
+    .humidityDisplay {
+        font-size: 1.5rem;
+    }
+
+    .descDisplay {
+        font-size: 2.5rem;
+    }
+    
+}
